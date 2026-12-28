@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981" />
+    </marker>
+    <marker id="arrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e" />
+    </marker>
+  </defs>
+
+  
+  <rect width="960" height="440" rx="16" fill="#0f172a" />
+  <rect x="1" y="1" width="958" height="438" rx="16" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  
+  <text x="40" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">CORE-76 ERP &amp; WMS — System Architecture</text>
+  <text x="40" y="72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#94a3b8">Multi-Branch Inventory • Rust (Axum/SQLx) • PostgreSQL • Astro • n8n Outbox</text>
+
+  
+  <rect x="40" y="120" width="220" height="190" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+  <text x="60" y="152" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#38bdf8">OPERATIONAL UI (ASTRO)</text>
+  <text x="60" y="176" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">erp-web (EN / ES)</text>
+  <text x="60" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Executive KPI Dashboard</text>
+  <text x="60" y="228" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• RFID / HID Burst Terminal</text>
+  <text x="60" y="250" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• POS Cash &amp; Blind Count</text>
+  <text x="60" y="272" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• 3-Way Reconciliation CSV</text>
+  <text x="60" y="294" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Admin (RBAC / Master)</text>
+
+  
+  <rect x="330" y="120" width="260" height="190" rx="12" fill="#1e293b" stroke="#f97316" stroke-width="2" />
+  <text x="350" y="152" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f97316">CORE ENGINE (RUST)</text>
+  <text x="350" y="176" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">erp-core (Axum + SQLx)</text>
+  <text x="350" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Argon2id + JWT Bearer Auth</text>
+  <text x="350" y="228" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Fixed-Point rust_decimal Math</text>
+  <text x="350" y="250" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Canonical UUID Row Locking</text>
+  <text x="350" y="272" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Lot Conversions &amp; Lineage</text>
+  <text x="350" y="294" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">• Offline SQLx Verification</text>
+
+  
+  <rect x="660" y="120" width="260" height="130" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2" />
+  <text x="680" y="152" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#10b981">ACID DATA STORE</text>
+  <text x="680" y="176" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">PostgreSQL</text>
+  <text x="680" y="204" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">kardex_movimientos • usuarios</text>
+  <text x="680" y="224" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">paquetes_inventario • caja_turnos</text>
+  <text x="680" y="242" font-family="ui-monospace, monospace" font-size="11" fill="#10b981">outbox_eventos (same TX)</text>
+
+  
+  <rect x="660" y="280" width="260" height="110" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="2" />
+  <text x="680" y="310" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f43f5e">ASYNC EVENT PIPELINE</text>
+  <text x="680" y="334" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">n8n Webhooks</text>
+  <text x="680" y="358" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">HMAC Check • Idempotency</text>
+  <text x="680" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">Topic Routing &amp; Alerts</text>
+
+  
+  <rect x="40" y="340" width="550" height="50" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1.5" />
+  <text x="60" y="370" font-family="ui-monospace, monospace" font-size="12" fill="#a78bfa">INFRA: Podman Compose • Multi-stage Containerfiles • Nginx + TLS (Full Strict)</text>
+
+  
+  <line x1="260" y1="215" x2="322" y2="215" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowBlue)" />
+  <text x="270" y="205" font-family="ui-monospace, monospace" font-size="10" fill="#38bdf8">REST / JWT</text>
+
+  <line x1="590" y1="185" x2="652" y2="185" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrowGreen)" />
+  <text x="598" y="175" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">SQLx TX</text>
+
+  <line x1="790" y1="250" x2="790" y2="272" stroke="#f43f5e" stroke-width="2.5" marker-end="url(#arrowPink)" />
+  <text x="800" y="266" font-family="ui-monospace, monospace" font-size="10" fill="#f43f5e">Outbox</text>
+</svg>
