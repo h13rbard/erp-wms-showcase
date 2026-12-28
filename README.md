@@ -87,6 +87,20 @@ Every critical operation (conversions, transfers, reconciliation alerts, waste l
 
 ---
 
+
+---
+
+## Interface Previews
+
+| Executive Dashboard (EN / ES) | RFID / HID Burst Terminal |
+| :---: | :---: |
+| ![Executive Dashboard](./screenshots/dashboard-bilingual.png) | ![RFID Burst Terminal](./screenshots/rfid-burst-terminal.png) |
+
+| POS Reconciliation |
+| :---: |
+| ![POS Cash Register](./screenshots/reconciliation.png) |
+
+
 ## Feature Flags & Bilingual Support
 
 The Astro frontend adapts dynamically via environment configuration:
@@ -103,6 +117,14 @@ The Astro frontend adapts dynamically via environment configuration:
 - **Offline-verified builds:** `cargo sqlx prepare` bundles query metadata into `.sqlx/` so multi-stage Podman `Containerfile`s compile cleanly without live database access.
 
 ---
+
+## Contact
+
+Designed and engineered by CORE-76 Consulting — Linux Infrastructure, Databases, Observability & Custom ERP/WMS Systems.
+
+    🌐 Website: core-76.com
+
+    💼 Focus: Rust / Axum • PostgreSQL • Astro • Podman • n8n • Wazuh / Prometheus / Grafana
 
 ## Repository Structure (Showcase)
 
