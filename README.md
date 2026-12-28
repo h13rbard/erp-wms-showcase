@@ -27,7 +27,7 @@ Instead of relying on bloated off-the-shelf platforms, the system pairs a transa
 
 ## System Architecture
 
-![System Architecture](./docs/arquitectura-sistema.svg)
+![System Architecture](./docs/system-architecture.svg)
 
 | Layer | Technology | Responsibility |
 | :--- | :--- | :--- |
@@ -47,7 +47,7 @@ Instead of relying on bloated off-the-shelf platforms, the system pairs a transa
 - Full transfer workflow between locations with in-transit tracking and audit trail.
 
 ### 2. RFID / HID Burst Capture & Package UID Traceability
-![RFID & 3-Way Reconciliation Flow](./docs/flujo-trazabilidad-rfid.svg)
+![RFID & 3-Way Reconciliation Flow](./docs/rfid-traceability-flow.svg)
 - High-speed **24-character Metrc `package_uid` scanning** optimized for HID/RFID handheld readers.
 - Real-time duplicate filtering in the browser before committing cycle counts or supplier receipts to the Rust engine.
 - **FEFO (First Expired, First Out)** expiration traffic-light monitoring (`30d / 60d / 90d` windows).
@@ -77,7 +77,7 @@ Instead of relying on bloated off-the-shelf platforms, the system pairs a transa
 
 ## Asynchronous Outbox & n8n Pipeline
 
-![Outbox to n8n Flow](./docs/flujo-outbox-n8n.svg)
+![Outbox to n8n Flow](./docs/n8n-outbox-flow.svg)
 
 Every critical operation (conversions, transfers, reconciliation alerts, waste logs, cash variances) writes an event to `public.outbox_eventos` **within the same PostgreSQL transaction** as the business update.
 
